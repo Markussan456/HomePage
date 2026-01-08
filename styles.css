@@ -41,6 +41,11 @@ header {
       transparent calc(50% + 1px)
     );
 }
+.abtmedesc {
+  width: 100%;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+}
 .selfie {
   width: 80%;
   height: 25rem;
@@ -72,13 +77,14 @@ h1 {
   margin-top: 2rem;
   margin-bottom: 1rem;
 }
-.headcontainer > p {
+.textwrapper > p {
   color: #333333;
   font-size: 16px; /* never smaller than 16px on mobile */
   line-height: 1.6;
   word-wrap: break-word;
   max-width: 100%;
   padding: 0 20px;
+  text-align: left;
 }
 .btncont {
   display: flex;
@@ -111,7 +117,7 @@ h2 {
   width: 80%;
   border-radius: 0.8rem;
   margin-bottom: 2rem;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
 }
 .colordiv {
   height: 60%;
@@ -181,6 +187,9 @@ footer {
   gap: 2rem;
   margin-bottom: 3rem;
 }
+.tabself {
+  display: none;
+}
 @media (min-width: 768px) {
   .headcontainer {
     display: flex;
@@ -188,6 +197,7 @@ footer {
     align-items: center;
     justify-content: center;
     padding: 20px 10px;
+    padding-top: 6rem;
     position: relative;
     background: linear-gradient(155deg, rgb(52, 214, 255) 50%, white 50%),
       linear-gradient(
@@ -197,5 +207,110 @@ footer {
         black calc(50% + 1px),
         transparent calc(50% + 1px)
       );
+  }
+  .selfie {
+    display: none;
+  }
+  .textwrapper {
+    width: 19rem;
+    height: 13rem;
+    font-size: 16px;
+  }
+  .abtmedesc {
+    width: 70%;
+    max-width: 33rem;
+    display: flex;
+    height: fit-content;
+    padding-bottom: 1rem;
+    align-content: flex-start;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    background-color: #faf9f6;
+    position: relative;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    border-radius: 1rem;
+  }
+  .tabself {
+    display: block;
+    width: 15rem;
+    height: 16rem;
+    object-fit: cover;
+    margin-top: -4rem;
+    margin-left: -2rem;
+
+    filter: brightness(0.8);
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+    border-radius: 0.6rem;
+    object-position: center top;
+  }
+  .btncont {
+    display: none;
+  }
+  .textoverlay {
+    position: absolute;
+    top: 2rem;
+    left: 23rem;
+    z-index: 2;
+  }
+  .abtmedesc > p {
+    color: #333333;
+    font-size: 16px; /* never smaller than 16px on mobile */
+    line-height: 1.6;
+    word-wrap: break-word;
+    max-width: 100%;
+    padding: 0 20px;
+    text-align: left;
+  }
+  h2 {
+    align-self: flex-start;
+  }
+  main {
+    padding-top: 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    justify-items: center;
+    align-items: center;
+    width: 100%;
+    padding-bottom: 6rem;
+  }
+  main > h2 {
+    grid-column: 1/-1;
+    position: absolute;
+    left: 3.4rem;
+    top: 29rem;
+  }
+  .projectboxes {
+    display: flex;
+    flex-direction: column;
+    height: 24rem;
+    width: 80%;
+    border-radius: 0.8rem;
+    margin-bottom: 2rem;
+  }
+  .footercont {
+    display: flex;
+    align-items: center;
+  }
+  .selfie2 {
+    width: 40%;
+    height: 24rem;
+    object-fit: cover;
+    position: relative;
+    right: 2rem;
+
+    filter: brightness(0.8);
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+  }
+  .footerdesc {
+    padding: 1.5rem;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    background-color: rgb(0, 204, 255);
   }
 }
