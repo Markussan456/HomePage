@@ -381,7 +381,7 @@ footer {
   }
   .textoverlayz {
     display: block;
-    position: relative;
+
     width: 100%;
     margin-top: -8rem;
     margin-left: -40rem;
@@ -406,8 +406,14 @@ footer {
   }
   .abtmedesc {
     width: 100%;
-    height: 16rem;
+    height: 18rem;
     text-align: center;
     font-family: "Playfair Display", serif;
+  }
+  .btncont {
+    display: flex;
+    margin-left: 25rem;
+    z-index: 3;
+    position: relative;
   }
 }
