@@ -324,6 +324,7 @@ footer {
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
+    color: rgb(10, 20, 30);
   }
 }
 @media (min-width: 1025px) {
@@ -363,7 +364,7 @@ footer {
     flex-wrap: wrap;
     padding: 2rem;
     position: relative;
-    background: linear-gradient(155deg, rgb(52, 214, 255) 50%, white 50%),
+    background: linear-gradient(165deg, rgb(52, 214, 255) 40%, white 50%),
       linear-gradient(
         155deg,
         transparent calc(50% - 1px),
@@ -415,5 +416,24 @@ footer {
     margin-left: 25rem;
     z-index: 3;
     position: relative;
+  }
+  main {
+    grid-template-columns: repeat(3, max-content);
+  }
+  .projectboxes {
+    margin-bottom: 2rem;
+    margin: 2rem;
+  }
+  .descdiv {
+    padding: 2rem;
+    align-items: flex-start;
+  }
+  .selfie2 {
+    width: 50%;
+    height: 23rem;
+    min-width: 40%;
+  }
+  .footerdesc > h3 {
+    align-self: flex-start;
   }
 }
